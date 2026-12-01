@@ -22,7 +22,7 @@ source:
     - patches/0003-link-mlir-dylib.patch
 
 build:
-  number: 0
+  number: 1
   # Upstream builds Windows with Bazel only. The CMake build is untested there.
   skip: win
 
